@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Josefina López | Backend Architect</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
+            rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Plus Jakarta Sans', sans-serif;
+                background-color: #0f172a;
+                color: #f1f5f9;
+            }
+
+            .glass {
+                background: rgba(30, 41, 59, 0.7);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+            }
+
+            .gradient-border {
+                border: 2px solid transparent;
+                background-image: linear-gradient(#0f172a, #0f172a), linear-gradient(to right, #3b82f6, #8b5cf6);
+                background-origin: border-box;
+                background-clip: padding-box, border-box;
+            }
+
+            .hero-glow {
+                position: absolute;
+                top: -10%;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 600px;
+                height: 400px;
+                background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(15, 23, 42, 0) 70%);
+                z-index: -1;
+            }
+
+            .tech-card:hover {
+                transform: translateY(-5px);
+                transition: all 0.3s ease;
+                border-color: #6366f1;
+            }
+
+        </style>
+    </head>
+
+    <body class="selection:bg-indigo-500/30">
+
+        <nav class="fixed w-full z-50 px-6 py-4">
+            <div class="max-w-6xl mx-auto glass rounded-2xl px-6 py-3 flex justify-between items-center shadow-2xl">
+                <span
+                    class="text-xl font-extrabold tracking-tighter bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Josefina Lopez</span>
+                <div class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
+                    <a href="#experiencia" class="hover:text-white transition">Experiencia</a>
+                    <a href="#proyectos" class="hover:text-white transition">Proyectos</a>
+                    <a href="#certificaciones" class="hover:text-white transition">Certificaciones</a>
+                </div>
+                <a href="mailto:vxc"
+                    class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs px-5 py-2.5 rounded-xl transition font-bold uppercase tracking-wider">Contacto</a>
+            </div>
+        </nav>
+
+        <section class="relative pt-40 pb-20 px-6 overflow-hidden">
+            <div class="hero-glow"></div>
+            <div class="max-w-4xl mx-auto text-center">
+                <span
+                    class="inline-block px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-bold mb-6 tracking-widest">INGENIERA
+                    EN SISTEMAS</span>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-8 leading-tight">Construyendo el <span
+                        class="bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500 bg-clip-text text-transparent">Backend</span>
+                    del futuro.</h1>
+                <p class="text-lg text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Especialista en arquitecturas con C#, Python y Java. Enfocada en la integración de servicios de
+                    datos masivos y soluciones escalables de alto rendimiento.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#proyectos"
+                        class="bg-white text-slate-950 px-8 py-3.5 rounded-2xl font-bold hover:bg-slate-200 transition">Ver
+                        Proyectos</a>
+                    <a href="https://github.com/JosefinaLopez" target='_blank'
+                        class="glass px-8 py-3.5 rounded-2xl font-bold hover:bg-white/10 transition flex items-center gap-2">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 px-6">
+            <div class="max-w-6xl mx-auto">
+                <h3 class="text-center text-sm font-bold tracking-[0.3em] text-slate-500 mb-10 uppercase">Stack Tecnológico &
+                    Herramientas</h3>
+        
+                <div
+                    class="flex flex-wrap justify-center gap-8 md:gap-12 opacity-80 hover:opacity-100 transition-opacity duration-500">
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fas fa-terminal text-4xl text-blue-500 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">C# / .NET</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fab fa-python text-4xl text-yellow-500 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">PYTHON</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fab fa-java text-4xl text-red-400 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">JAVA</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fab fa-angular text-4xl text-red-600 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">ANGULAR</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fas fa-database text-4xl text-indigo-400 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">SQL SERVER</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fas fa-layer-group text-4xl text-orange-400 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">TALEND ETL</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fas fa-chart-bar text-4xl text-yellow-400 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">POWER BI</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fab fa-git-alt text-4xl text-orange-600 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">GIT/GITHUB</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fab fa-js text-4xl text-yellow-300 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">JAVASCRIPT</span>
+                    </div>
+        
+                    <div class="flex flex-col items-center group">
+                        <i class="fas fa-network-wired text-4xl text-green-400 mb-2 group-hover:scale-110 transition"></i>
+                        <span class="text-[10px] font-bold text-slate-400">SOAP / API</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-10 px-6">
+            <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="glass p-6 rounded-3xl text-center">
+                    <h3 class="text-3xl font-bold text-blue-400 mb-1">SQL+</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest">Bases de Datos</p>
+                </div>
+                <div class="glass p-6 rounded-3xl text-center">
+                    <h3 class="text-3xl font-bold text-purple-400 mb-1">SOAP</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest">Integraciones</p>
+                </div>
+                <div class="glass p-6 rounded-3xl text-center">
+                    <h3 class="text-3xl font-bold text-indigo-400 mb-1">Python</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest">Backend Logic</p>
+                </div>
+                <div class="glass p-6 rounded-3xl text-center">
+                    <h3 class="text-3xl font-bold text-red-400 mb-1">Angular</h3>
+                    <p class="text-xs text-slate-500 uppercase tracking-widest">Frontend Dev</p>
+                </div>
+            </div>
+        </section>
+
+<section id="proyectos" class="py-24 px-6 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto">
+        <div class="mb-16">
+            <h2 class="text-3xl font-bold mb-2">Portfolio de Proyectos</h2>
+            <p class="text-slate-500">Trayectoria de desarrollo desde innovación académica hasta soluciones
+                profesionales.</p>
+            <div class="h-1 w-20 bg-blue-600 mt-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="glass p-6 rounded-3xl border border-slate-700 hover:border-blue-500 transition group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-blue-500 text-3xl"><i class="fas fa-notes-medical"></i></div>
+                    <span
+                        class="text-[10px] font-bold py-1 px-3 bg-blue-500/10 text-blue-400 rounded-full italic">2025</span>
+                </div>
+                <h3 class="text-lg font-bold mb-2">HealthTime</h3>
+                <p class="text-slate-400 text-xs mb-4">App móvil para el registro y monitoreo médico personal. Enfoque
+                    en UX y persistencia de datos.</p>
+                <div class="flex gap-2">
+                    <span class="text-[9px] bg-slate-800 px-2 py-1 rounded text-slate-300">Personal Project</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border border-slate-700 hover:border-green-500 transition group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-green-500 text-3xl"><i class="fas fa-hospital-user"></i></div>
+                    <span
+                        class="text-[10px] font-bold py-1 px-3 bg-green-500/10 text-green-400 rounded-full">2024</span>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Clínica PEDFAM</h3>
+                <p class="text-slate-400 text-xs mb-4">Sistema de gestión de salud para médicos y pacientes.
+                    Optimización de flujos clínicos.</p>
+                <div class="flex gap-2">
+                    <span class="text-[9px] bg-slate-800 px-2 py-1 rounded text-slate-300">Enterprise</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border border-slate-700 hover:border-purple-500 transition group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-purple-500 text-3xl"><i class="fas fa-music"></i></div>
+                    <span
+                        class="text-[10px] font-bold py-1 px-3 bg-purple-500/10 text-purple-400 rounded-full italic">2024</span>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Harmony Together</h3>
+                <p class="text-slate-400 text-xs mb-4">Reproductor de música en tiempo real. Gestión de estados y
+                    streaming mobile.</p>
+                <div class="flex gap-2">
+                    <span class="text-[9px] bg-slate-800 px-2 py-1 rounded text-slate-300">Mobile Dev</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border border-slate-700 hover:border-yellow-500 transition group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-yellow-500 text-3xl"><i class="fab fa-python"></i></div>
+                    <span
+                        class="text-[10px] font-bold py-1 px-3 bg-yellow-500/10 text-yellow-400 rounded-full italic">2023</span>
+                </div>
+                <h3 class="text-lg font-bold mb-2">AttendanceStudent</h3>
+                <p class="text-slate-400 text-xs mb-4">Sistema web integral desarrollado en Python para la gestión de
+                    asistencia académica.</p>
+                <div class="flex gap-2">
+                    <span class="text-[9px] bg-slate-800 px-2 py-1 rounded text-slate-300">Python/Web</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border border-slate-700 hover:border-pink-500 transition group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-pink-500 text-3xl"><i class="fas fa-vote-yea"></i></div>
+                    <span class="text-[10px] font-bold py-1 px-3 bg-pink-500/10 text-pink-400 rounded-full">2023</span>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Jury Voting (Web)</h3>
+                <p class="text-slate-400 text-xs mb-4">Plataforma de votación desarrollada para Miss Teen Nicaragua.
+                    Enfoque en seguridad.</p>
+                <div class="flex gap-2">
+                    <span class="text-[9px] bg-slate-800 px-2 py-1 rounded text-slate-300">Miss Teen NI</span>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl border border-slate-700 hover:border-indigo-500 transition group">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-indigo-500 text-3xl"><i class="fas fa-qrcode"></i></div>
+                    <span
+                        class="text-[10px] font-bold py-1 px-3 bg-indigo-500/10 text-indigo-400 rounded-full">2022</span>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Attendance QR</h3>
+                <p class="text-slate-400 text-xs mb-4">Aplicación pionera en tiempo real con códigos QR. Centro de
+                    Innovación UNAN.</p>
+                <div class="flex gap-2">
+                    <span class="text-[9px] bg-slate-800 px-2 py-1 rounded text-slate-300">IoT / Innovación</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="certificaciones" class="py-24 px-6 relative">
+    <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-extrabold text-white mb-4">Certificaciones & Títulos</h2>
+            <div class="h-1 w-20 bg-indigo-500 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div
+                class="group bg-slate-800/50 border border-slate-700 p-8 rounded-3xl hover:border-red-500/50 transition-all duration-300 shadow-xl">
+                <div class="flex items-start justify-between">
+                    <div class="bg-red-500/10 p-4 rounded-2xl">
+                        <i class="fas fa-university text-3xl text-red-500"></i>
+                    </div>
+                    <span
+                        class="text-[10px] font-bold bg-red-500/20 text-red-400 px-3 py-1 rounded-full uppercase">Harvard
+                        University</span>
+                </div>
+                <h4 class="text-xl font-bold mt-6 mb-2 text-white group-hover:text-red-400 transition">CS50W: Web
+                    Programming</h4>
+                <p class="text-slate-400 text-sm">Python, JavaScript, SQL, and Frameworks. Un curso de élite que valida
+                    capacidades de ingeniería fullstack.</p>
+            </div>
+
+            <div
+                class="group bg-slate-800/50 border border-slate-700 p-8 rounded-3xl hover:border-red-600 transition-all duration-300 shadow-xl border-l-4 border-l-red-600">
+                <div class="flex items-start justify-between">
+                    <div class="bg-red-600/10 p-4 rounded-2xl">
+                        <i class="fab fa-angular text-4xl text-red-600"></i>
+                    </div>
+                    <span
+                        class="text-[10px] font-bold bg-red-600/20 text-red-500 px-3 py-1 rounded-full uppercase">Udemy
+                        Official</span>
+                </div>
+                <h4 class="text-xl font-bold mt-6 mb-2 text-white group-hover:text-red-500 transition">Angular: The
+                    Complete Guide</h4>
+                <p class="text-slate-400 text-sm">Dominio avanzado de TypeScript, componentes, servicios y Single Page
+                    Applications (SPA).</p>
+            </div>
+
+            <div
+                class="group bg-slate-800/50 border border-slate-700 p-8 rounded-3xl hover:border-blue-500/50 transition-all duration-300 shadow-xl">
+                <div class="flex items-start justify-between">
+                    <div class="bg-blue-500/10 p-4 rounded-2xl">
+                        <i class="fab fa-python text-3xl text-blue-500"></i>
+                    </div>
+                    <span
+                        class="text-[10px] font-bold bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full uppercase">Harvard
+                        University</span>
+                </div>
+                <h4 class="text-xl font-bold mt-6 mb-2 text-white group-hover:text-blue-400 transition">CS50P:
+                    Programming with Python</h4>
+                <p class="text-slate-400 text-sm">Certificación técnica en lógica de programación, algoritmos y
+                    estructuras de datos en Python.</p>
+            </div>
+
+            <div
+                class="group bg-slate-800/50 border border-slate-700 p-8 rounded-3xl hover:border-indigo-500/50 transition-all duration-300 shadow-xl">
+                <div class="flex items-start justify-between">
+                    <div class="bg-indigo-500/10 p-4 rounded-2xl">
+                        <i class="fas fa-chart-line text-3xl text-indigo-500"></i>
+                    </div>
+                    <span
+                        class="text-[10px] font-bold bg-indigo-500/20 text-indigo-400 px-3 py-1 rounded-full uppercase">Data
+                        Specialist</span>
+                </div>
+                <h4 class="text-xl font-bold mt-6 mb-2 text-white group-hover:text-indigo-400 transition">R & Python:
+                    Data Science</h4>
+                <p class="text-slate-400 text-sm">Especialización en minería de datos, análisis estadístico y
+                    procesamiento masivo de información.</p>
+            </div>
+
+        </div>
+
+        <div class="mt-12 p-8 glass rounded-3xl border-dashed border-2 border-slate-700 text-center">
+            <i class="fas fa-user-graduate text-4xl text-indigo-500 mb-4"></i>
+            <h3 class="text-2xl font-bold text-white">Ingeniería en Sistemas</h3>
+            <p class="text-slate-400">Universidad Nacional Autónoma de Nicaragua (UNAN-Managua) | Graduada 2024</p>
+        </div>
+    </div>
+</section>
